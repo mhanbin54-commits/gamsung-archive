@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mhanbin54-commits.github.io/gamsung-archive/sitemap.xml

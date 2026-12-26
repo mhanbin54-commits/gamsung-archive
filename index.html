@@ -1,0 +1,1707 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>감성폰 아카이브 | 레트로 아이폰 6s · SE 전문</title>
+<meta name="description" content="레트로 감성 아이폰 6s, iPhone SE 1세대 검수 완료 A급 스토어. 기종과 색상을 고르고 바로 주문서를 접수하세요.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="감성폰 아카이브 | 레트로 아이폰 6s · SE 전문">
+<meta property="og:description" content="레트로 감성 아이폰 6s, iPhone SE 1세대 검수 완료 A급 스토어.">
+<meta property="og:image" content="https://mhanbin54-commits.github.io/gamsung-archive/images/6s-silver.png">
+<meta property="og:url" content="https://mhanbin54-commits.github.io/gamsung-archive/">
+<style>
+  :root {
+    --bg: #f5f4f0;
+    --surface: #ffffff;
+    --surface-soft: #eceae4;
+    --line: #e5e3dc;
+    --ink: #181817;
+    --muted: #6c6a64;
+    --accent: #0066cc;
+    --accent-hover: #0052a3;
+    --accent-disabled: #93bce3;
+    --discount: #d93025;
+    --ok: #137333;
+    --ok-bg: #e6f4ea;
+    --warn-bg: #fef7e0;
+    --warn-ink: #8a5300;
+    --info-bg: #e8f0fe;
+    --info-ink: #1967d2;
+    --radius: 18px;
+    --radius-sm: 12px;
+    --shadow: 0 2px 12px rgba(24, 24, 23, 0.04);
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+    line-height: 1.5;
+    overflow-x: hidden;
+  }
+  body {
+    padding-bottom: calc(36px + env(safe-area-inset-bottom, 0px));
+  }
+  button, input, textarea, select {
+    font: inherit;
+    color: inherit;
+  }
+  .container {
+    width: 100%;
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 16px 16px 0;
+  }
+
+  /* Header */
+  .header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 8px 0 14px;
+  }
+  .brand-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .admin-top-badge {
+    font-size: 11px;
+    font-weight: 800;
+    color: #fff;
+    background: var(--accent);
+    padding: 4px 8px;
+    border-radius: 999px;
+    line-height: 1.2;
+    white-space: nowrap;
+  }
+  .brand h1 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: -0.025em;
+  }
+  .brand p {
+    margin: 2px 0 0;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .auth-btn {
+    min-height: 44px;
+    padding: 0 16px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: var(--shadow);
+    white-space: nowrap;
+  }
+  .auth-btn.admin-on {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .auth-btn:active { transform: scale(0.97); }
+
+  /* Tabs */
+  .tabs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 4px;
+    background: var(--surface-soft);
+    padding: 4px;
+    border-radius: 14px;
+    margin-bottom: 14px;
+  }
+  .tabs.cols-4 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .tab {
+    min-height: 44px;
+    border: 0;
+    background: transparent;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--muted);
+    cursor: pointer;
+    transition: background 0.16s, color 0.16s;
+    white-space: nowrap;
+  }
+  .tab.active {
+    background: var(--surface);
+    color: var(--ink);
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+  }
+
+  /* Notice */
+  .notice {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-sm);
+    padding: 12px 16px;
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 16px;
+  }
+  .notice strong { color: var(--ink); }
+
+  /* Product Grid */
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  @media (min-width: 680px) {
+    .grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+  }
+  .img-wrap {
+    position: relative;
+    background: #ffffff;
+    border-bottom: 1px solid var(--line);
+    aspect-ratio: 4 / 3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+  .img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 12px;
+    transition: opacity 0.2s, filter 0.2s;
+  }
+  .card.soldout .img-wrap img {
+    opacity: 0.45;
+    filter: grayscale(0.35);
+  }
+  .soldout-badge {
+    position: absolute;
+    width: 84px;
+    height: 84px;
+    border-radius: 999px;
+    background: rgba(34, 34, 33, 0.86);
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    line-height: 1.25;
+  }
+  .soldout-badge strong { font-size: 15px; font-weight: 700; }
+  .soldout-badge span { font-size: 11px; opacity: 0.88; margin-top: 2px; }
+
+  .card-body {
+    padding: 16px 18px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+  }
+  .card-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .card-head h2 {
+    margin: 0;
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+  .spec-pill {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--muted);
+    background: var(--surface-soft);
+    padding: 5px 10px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .desc {
+    margin: 0;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .colors {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 2px;
+  }
+  .color-btn {
+    min-height: 44px;
+    padding: 0 13px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--muted);
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    cursor: pointer;
+    transition: border-color 0.15s, color 0.15s;
+  }
+  .color-btn.selected {
+    border-color: var(--accent);
+    color: var(--ink);
+    box-shadow: 0 0 0 1px var(--accent);
+  }
+  .color-btn:active { transform: scale(0.97); }
+  .dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 999px;
+    display: inline-block;
+    border: 1px solid rgba(0,0,0,0.18);
+  }
+  .dot.spacegray { background: #3f4146; }
+  .dot.silver { background: #dfe1e5; }
+
+  .price-row {
+    margin-top: auto;
+    padding-top: 8px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .price-orig {
+    font-size: 12px;
+    color: var(--muted);
+    text-decoration: line-through;
+    margin-bottom: 1px;
+  }
+  .price-now {
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
+  }
+  .discount {
+    font-size: 16px;
+    font-weight: 800;
+    color: var(--discount);
+  }
+  .final-price {
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+  .order-btn {
+    min-height: 44px;
+    min-width: 112px;
+    padding: 0 18px;
+    border: 0;
+    border-radius: 12px;
+    background: var(--accent);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.15s, transform 0.1s;
+    white-space: nowrap;
+  }
+  .order-btn:hover:not(:disabled) { background: var(--accent-hover); }
+  .order-btn:active:not(:disabled) { transform: scale(0.97); }
+  .order-btn:disabled {
+    background: var(--accent-disabled);
+    cursor: not-allowed;
+  }
+
+  /* Reviews */
+  .section { margin-top: 26px; }
+  .section-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+  }
+  .section-head h2 {
+    margin: 0;
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+  .rating-meta {
+    font-size: 14px;
+    color: var(--muted);
+    margin-top: 2px;
+  }
+  .rating-meta strong { color: var(--ink); }
+  .ghost-btn {
+    min-height: 44px;
+    padding: 0 14px;
+    border-radius: 12px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: var(--shadow);
+  }
+  .ghost-btn:active { transform: scale(0.97); }
+  .review-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  @media (min-width: 680px) {
+    .review-list { grid-template-columns: repeat(2, 1fr); }
+  }
+  .review-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 14px 16px;
+    box-shadow: var(--shadow);
+  }
+  .review-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .stars { color: #f59e0b; font-size: 13px; letter-spacing: 1px; }
+  .review-model {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 4px;
+    font-weight: 600;
+  }
+  .review-card p { margin: 8px 0; font-size: 14px; color: var(--ink); }
+  .review-author { font-size: 12px; color: var(--muted); }
+  .more-btn {
+    width: 100%;
+    min-height: 46px;
+    margin-top: 12px;
+    border-radius: 12px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--muted);
+    cursor: pointer;
+  }
+
+  /* Panels */
+  .panel {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 20px;
+    box-shadow: var(--shadow);
+  }
+  .panel-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+  .panel-head h2 { margin: 0; font-size: 19px; font-weight: 800; }
+  .panel-head p { margin: 4px 0 0; font-size: 13px; color: var(--muted); }
+  .field { margin-bottom: 12px; }
+  .field label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: var(--ink);
+  }
+  .field input, .field textarea, .field select {
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid var(--line);
+    background: #faf9f6;
+    font-size: 14px;
+    outline: none;
+  }
+  .field input:focus, .field textarea:focus, .field select:focus {
+    border-color: var(--accent);
+    background: #fff;
+  }
+  .field textarea { min-height: 92px; resize: vertical; }
+  .primary-full {
+    width: 100%;
+    min-height: 48px;
+    border: 0;
+    border-radius: 12px;
+    background: var(--accent);
+    color: #fff;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .primary-full:active { transform: scale(0.99); }
+
+  /* Admin stats & controls */
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-bottom: 18px;
+  }
+  @media (min-width: 680px) {
+    .stats-grid { grid-template-columns: repeat(4, 1fr); }
+  }
+  .stat-card {
+    background: #faf9f6;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 14px;
+  }
+  .stat-label { font-size: 12px; color: var(--muted); font-weight: 600; }
+  .stat-val { font-size: 20px; font-weight: 800; margin-top: 4px; letter-spacing: -0.02em; }
+
+  .admin-subtabs {
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+    padding-bottom: 4px;
+    margin-bottom: 14px;
+  }
+  .pill-btn {
+    min-height: 40px;
+    padding: 0 14px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: #faf9f6;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--muted);
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .pill-btn.active {
+    background: var(--ink);
+    color: #fff;
+    border-color: var(--ink);
+  }
+  .stock-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding: 10px 0;
+    border-top: 1px solid var(--line);
+  }
+  .stock-row:first-of-type { border-top: 0; }
+  .toggle-btn {
+    min-height: 38px;
+    padding: 0 14px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .toggle-btn.on {
+    background: var(--ok-bg);
+    color: var(--ok);
+    border-color: #a8dab5;
+  }
+  .toggle-btn.off {
+    background: #fce8e6;
+    color: var(--discount);
+    border-color: #f6aea9;
+  }
+  .inline-input {
+    width: 120px;
+    min-height: 40px;
+    padding: 6px 10px;
+    border-radius: 10px;
+    border: 1px solid var(--line);
+    background: #fff;
+    font-size: 14px;
+    font-weight: 700;
+  }
+  .reply-box {
+    margin-top: 8px;
+    background: var(--info-bg);
+    color: var(--info-ink);
+    border-radius: 10px;
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+
+  .item-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+  }
+  .record-card {
+    border: 1px solid var(--line);
+    background: #faf9f6;
+    border-radius: 12px;
+    padding: 14px;
+  }
+  .record-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 6px;
+    flex-wrap: wrap;
+  }
+  .status-pill {
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px 8px;
+    border-radius: 999px;
+    background: var(--warn-bg);
+    color: var(--warn-ink);
+  }
+  .status-pill.ok { background: var(--ok-bg); color: var(--ok); }
+  .status-pill.info { background: var(--info-bg); color: var(--info-ink); }
+  .record-meta { font-size: 12px; color: var(--muted); }
+  .record-title { font-size: 14px; font-weight: 700; margin: 2px 0; }
+  .row-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 8px;
+  }
+  .small-select {
+    min-height: 38px;
+    padding: 0 10px;
+    border-radius: 8px;
+    border: 1px solid var(--line);
+    background: #fff;
+    font-size: 12px;
+    font-weight: 700;
+  }
+  .small-btn {
+    min-height: 38px;
+    padding: 0 12px;
+    border-radius: 8px;
+    border: 0;
+    background: var(--accent);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .danger-link {
+    min-height: 38px;
+    padding: 0 10px;
+    border: 0;
+    background: transparent;
+    color: var(--discount);
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .empty {
+    text-align: center;
+    padding: 28px 12px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+
+  /* Modal */
+  .backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.42);
+    display: none;
+    align-items: flex-end;
+    justify-content: center;
+    z-index: 50;
+    padding: 12px;
+  }
+  .backdrop.open { display: flex; }
+  @media (min-width: 640px) {
+    .backdrop { align-items: center; }
+  }
+  .modal {
+    width: 100%;
+    max-width: 440px;
+    max-height: 90vh;
+    overflow-y: auto;
+    background: var(--surface);
+    border-radius: 20px;
+    padding: 20px 20px calc(20px + env(safe-area-inset-bottom, 0px));
+    box-shadow: 0 16px 48px rgba(0,0,0,0.2);
+  }
+  .modal-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 14px;
+  }
+  .modal-head h3 { margin: 0; font-size: 18px; font-weight: 800; }
+  .close-btn {
+    min-width: 44px;
+    min-height: 44px;
+    border: 0;
+    background: transparent;
+    font-size: 24px;
+    line-height: 1;
+    color: var(--muted);
+    cursor: pointer;
+  }
+  .summary-box {
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 12px;
+    margin-bottom: 14px;
+    font-size: 13px;
+  }
+  .summary-box strong { font-size: 15px; }
+  .star-picker { display: flex; gap: 6px; }
+  .star-pick {
+    min-width: 44px;
+    min-height: 44px;
+    border-radius: 10px;
+    border: 1px solid var(--line);
+    background: #faf9f6;
+    font-size: 20px;
+    color: #d1d5db;
+    cursor: pointer;
+  }
+  .star-pick.on {
+    color: #f59e0b;
+    border-color: #f59e0b;
+    background: #fffbeb;
+  }
+
+  /* Toast */
+  .toast {
+    position: fixed;
+    left: 50%;
+    bottom: calc(24px + env(safe-area-inset-bottom, 0px));
+    transform: translateX(-50%) translateY(20px);
+    background: #181817;
+    color: #fff;
+    padding: 12px 18px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s, transform 0.2s;
+    z-index: 80;
+    white-space: nowrap;
+  }
+  .toast.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+  .hidden { display: none !important; }
+  .note-small {
+    margin-top: 10px;
+    font-size: 12px;
+    color: var(--muted);
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header class="header">
+    <div class="brand">
+      <div class="brand-row">
+        <span class="admin-top-badge hidden" id="adminTopBadge">관리자 계정</span>
+        <h1>감성폰 아카이브</h1>
+      </div>
+      <p>레트로 아이폰 검수 완료 · 주문 접수</p>
+    </div>
+    <button type="button" class="auth-btn" id="authBtn">로그인 / 가입</button>
+  </header>
+
+  <nav class="tabs" id="mainTabs" aria-label="메인 메뉴">
+    <button type="button" class="tab active" data-tab="store">스토어</button>
+    <button type="button" class="tab" data-tab="mypage">마이페이지</button>
+    <button type="button" class="tab" data-tab="cs">고객센터</button>
+    <button type="button" class="tab hidden" id="adminTabBtn" data-tab="admin">관리자</button>
+  </nav>
+
+  <!-- STORE TAB -->
+  <main id="tab-store">
+    <div class="notice">
+      <strong>주문 안내</strong> · 기종과 색상을 고른 뒤 주문서를 접수해 주세요.
+    </div>
+
+    <div class="grid" id="productGrid"></div>
+
+    <section class="section" aria-label="구매 후기">
+      <div class="section-head">
+        <div>
+          <h2>실제 구매 후기</h2>
+          <div class="rating-meta" id="ratingSummary"></div>
+        </div>
+        <button type="button" class="ghost-btn" id="openReviewBtn">✍️ 후기 작성</button>
+      </div>
+      <div class="review-list" id="reviewList"></div>
+      <button type="button" class="more-btn hidden" id="moreReviewsBtn"></button>
+    </section>
+  </main>
+
+  <!-- MY PAGE TAB -->
+  <section id="tab-mypage" class="hidden">
+    <div class="panel">
+      <div class="panel-head">
+        <div>
+          <h2>마이페이지 · 주문 내역</h2>
+          <p id="mypageUserDesc">접수한 주문과 입금 상태를 여기서 확인하실 수 있어요.</p>
+        </div>
+        <button type="button" class="ghost-btn" data-goto="store">스토어로</button>
+      </div>
+      <div id="orderList"></div>
+    </div>
+  </section>
+
+  <!-- CS TAB -->
+  <section id="tab-cs" class="hidden">
+    <div class="panel">
+      <div class="panel-head">
+        <div>
+          <h2>고객센터 · 1:1 문의</h2>
+          <p>궁금한 점이나 배송·입금 문의를 남기시면 확인 후 답변드려요.</p>
+        </div>
+        <button type="button" class="ghost-btn" data-goto="store">스토어로</button>
+      </div>
+
+      <form id="inquiryForm">
+        <div class="field">
+          <label for="inqName">이름 (또는 닉네임)</label>
+          <input id="inqName" type="text" placeholder="예: 홍길동" required>
+        </div>
+        <div class="field">
+          <label for="inqContact">답변 받을 연락처 (전화번호 또는 카톡/인스타 ID)</label>
+          <input id="inqContact" type="text" placeholder="예: 010-0000-0000 또는 @id" required>
+        </div>
+        <div class="field">
+          <label for="inqTitle">문의 제목</label>
+          <input id="inqTitle" type="text" placeholder="예: 입금 확인 / 배송 일정 / 제품 상태 문의" required>
+        </div>
+        <div class="field">
+          <label for="inqBody">문의 내용</label>
+          <textarea id="inqBody" placeholder="궁금하신 내용을 편하게 적어 주세요." required></textarea>
+        </div>
+        <button type="submit" class="primary-full">문의 보내기</button>
+      </form>
+
+      <div class="section">
+        <div class="section-head">
+          <h2>내 문의 내역</h2>
+        </div>
+        <div id="inquiryList"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ADMIN SUPERVISOR TAB -->
+  <section id="tab-admin" class="hidden">
+    <div class="panel">
+      <div class="panel-head">
+        <div>
+          <h2>슈퍼바이저 관리자</h2>
+          <p>전체 주문·재고·가격·1:1 문의 답변·후기를 한곳에서 관리합니다.</p>
+        </div>
+        <button type="button" class="ghost-btn" data-goto="store">스토어 보기</button>
+      </div>
+
+      <div class="stats-grid" id="adminStats"></div>
+
+      <div class="admin-subtabs">
+        <button type="button" class="pill-btn active" data-admintab="orders">주문 관리</button>
+        <button type="button" class="pill-btn" data-admintab="inventory">상품·재고·가격</button>
+        <button type="button" class="pill-btn" data-admintab="inquiries">1:1 문의 답변</button>
+        <button type="button" class="pill-btn" data-admintab="reviews">후기 관리</button>
+      </div>
+
+      <div id="adminPanelBody"></div>
+    </div>
+  </section>
+</div>
+
+<!-- AUTH MODAL -->
+<div class="backdrop" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authModalTitle">
+  <div class="modal">
+    <div class="modal-head">
+      <h3 id="authModalTitle">로그인</h3>
+      <button type="button" class="close-btn" data-close="authModal" aria-label="닫기">×</button>
+    </div>
+    <div class="tabs" style="margin-bottom:14px; grid-template-columns:1fr 1fr;">
+      <button type="button" class="tab active" id="authModeLogin">로그인</button>
+      <button type="button" class="tab" id="authModeSignup">회원가입</button>
+    </div>
+    <form id="authForm">
+      <div class="field">
+        <label for="authId">아이디</label>
+        <input id="authId" type="text" autocomplete="username" required placeholder="아이디 입력">
+      </div>
+      <div class="field">
+        <label for="authPw">비밀번호</label>
+        <input id="authPw" type="password" autocomplete="current-password" required placeholder="비밀번호 입력">
+      </div>
+      <div class="field hidden" id="authNickWrap">
+        <label for="authNick">닉네임</label>
+        <input id="authNick" type="text" placeholder="화면에 표시될 이름">
+      </div>
+      <div id="authError" class="hidden" style="color:var(--discount); font-size:13px; font-weight:600; margin-bottom:10px;"></div>
+      <button type="submit" class="primary-full" id="authSubmitBtn">로그인</button>
+      <button type="button" class="more-btn hidden" id="logoutBtn" style="margin-top:10px;">로그아웃</button>
+    </form>
+  </div>
+</div>
+
+<!-- ORDER MODAL -->
+<div class="backdrop" id="orderModal" role="dialog" aria-modal="true" aria-labelledby="orderModalTitle">
+  <div class="modal">
+    <div class="modal-head">
+      <h3 id="orderModalTitle">주문서 작성</h3>
+      <button type="button" class="close-btn" data-close="orderModal" aria-label="닫기">×</button>
+    </div>
+    <div id="orderFormWrap">
+      <div class="summary-box" id="orderSummary"></div>
+      <form id="orderForm">
+        <div class="field">
+          <label for="ordName">받는 분 성함</label>
+          <input id="ordName" type="text" required placeholder="실명 입력">
+        </div>
+        <div class="field">
+          <label for="ordPhone">연락처</label>
+          <input id="ordPhone" type="tel" required placeholder="010-0000-0000">
+        </div>
+        <div class="field">
+          <label for="ordAddr">배송 주소</label>
+          <input id="ordAddr" type="text" required placeholder="도로명 주소 및 상세 주소">
+        </div>
+        <div class="field">
+          <label for="ordDepositor">입금자명</label>
+          <input id="ordDepositor" type="text" required placeholder="주문자와 다를 경우 기재">
+        </div>
+        <div class="field">
+          <label for="ordMemo">요청사항 (선택)</label>
+          <input id="ordMemo" type="text" placeholder="예: 문 앞에 놓아 주세요">
+        </div>
+        <button type="submit" class="primary-full">주문 접수하기</button>
+      </form>
+    </div>
+    <div id="orderDoneWrap" class="hidden" style="text-align:center; padding:10px 0;">
+      <div style="font-size:36px; margin-bottom:6px;">✅</div>
+      <h3 style="margin:0 0 8px;">주문 접수 완료!</h3>
+      <p style="font-size:14px; color:var(--muted); margin:0 0 16px;" id="orderDoneText"></p>
+      <button type="button" class="primary-full" id="goMypageAfterOrder">주문 내역 확인하기</button>
+    </div>
+  </div>
+</div>
+
+<!-- REVIEW MODAL -->
+<div class="backdrop" id="reviewModal" role="dialog" aria-modal="true" aria-labelledby="reviewModalTitle">
+  <div class="modal">
+    <div class="modal-head">
+      <h3 id="reviewModalTitle">구매 후기 작성</h3>
+      <button type="button" class="close-btn" data-close="reviewModal" aria-label="닫기">×</button>
+    </div>
+    <form id="reviewForm">
+      <div class="field">
+        <label>별점</label>
+        <div class="star-picker" id="starPicker">
+          <button type="button" class="star-pick on" data-star="1">★</button>
+          <button type="button" class="star-pick on" data-star="2">★</button>
+          <button type="button" class="star-pick on" data-star="3">★</button>
+          <button type="button" class="star-pick on" data-star="4">★</button>
+          <button type="button" class="star-pick on" data-star="5">★</button>
+        </div>
+      </div>
+      <div class="field">
+        <label for="revModel">구매 기종</label>
+        <select id="revModel">
+          <option value="iPhone 6s 32GB · 실버">iPhone 6s 32GB · 실버</option>
+          <option value="iPhone 6s 32GB · 스페이스 그레이">iPhone 6s 32GB · 스페이스 그레이</option>
+          <option value="iPhone 6s 16GB · 스페이스 그레이">iPhone 6s 16GB · 스페이스 그레이</option>
+          <option value="iPhone 6s 16GB · 실버">iPhone 6s 16GB · 실버</option>
+          <option value="iPhone SE 1st 32GB · 스페이스 그레이">iPhone SE 1st 32GB · 스페이스 그레이</option>
+          <option value="iPhone SE 1st 32GB · 실버">iPhone SE 1st 32GB · 실버</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="revAuthor">작성자 (표시 이름)</label>
+        <input id="revAuthor" type="text" required placeholder="예: 김*수">
+      </div>
+      <div class="field">
+        <label for="revBody">후기 내용</label>
+        <textarea id="revBody" required placeholder="사진 색감, 외관 상태, 배송 등 솔직한 후기를 남겨 주세요."></textarea>
+      </div>
+      <button type="submit" class="primary-full">후기 등록하기</button>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(() => {
+  const SUP_ID = "mhb0413";
+  const SUP_HASH = "c3b0482984ade16a38d7c33c5a715817e3c60dce3cf20277c9a66b34ccfbc5d6";
+  const ORDER_STATUSES = ["입금 확인 대기", "입금 완료", "배송 준비중", "발송 완료", "거래 완료", "취소"];
+
+  async function sha256Hex(text) {
+    const data = new TextEncoder().encode(text);
+    const buf = await crypto.subtle.digest("SHA-256", data);
+    return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, "0")).join("");
+  }
+
+  const BASE_PRODUCTS = [
+    {
+      id: "6s-16",
+      name: "iPhone 6s",
+      spec: "16GB · A급",
+      desc: "입문용 가성비 · 3.5mm 이어폰 단자와 빈티지 색감",
+      origPrice: 109000,
+      discount: 9,
+      price: 99000,
+      defaultColor: "spacegray",
+      colors: [
+        { key: "spacegray", label: "스페이스 그레이", img: "images/6s-spacegray.png", soldOut: true },
+        { key: "silver", label: "실버", img: "images/6s-silver.png", soldOut: true }
+      ]
+    },
+    {
+      id: "6s-32",
+      name: "iPhone 6s",
+      spec: "32GB · A급",
+      desc: "넉넉한 사진 저장 · 3.5mm 이어폰 단자와 빈티지 색감",
+      origPrice: 119000,
+      discount: 8,
+      price: 109000,
+      defaultColor: "silver",
+      colors: [
+        { key: "spacegray", label: "스페이스 그레이", img: "images/6s-spacegray.png", soldOut: true },
+        { key: "silver", label: "실버", img: "images/6s-silver.png", soldOut: false }
+      ]
+    },
+    {
+      id: "se1-32",
+      name: "iPhone SE 1st",
+      spec: "32GB · A급",
+      desc: "한 손에 들어오는 각진 바디 · 6s와 동일한 칩셋과 빈티지 색감",
+      origPrice: 125000,
+      discount: 8,
+      price: 115000,
+      defaultColor: "spacegray",
+      colors: [
+        { key: "spacegray", label: "스페이스 그레이", img: "images/se1-spacegray.png", soldOut: true },
+        { key: "silver", label: "실버", img: "images/se1-silver.png", soldOut: true }
+      ]
+    }
+  ];
+
+  const SEED_REVIEWS = [
+    { id: "seed-1", stars: 5, date: "2026.12.23", model: "iPhone 6s 32GB · 실버", text: "빈티지 색감 미쳤어요 ㅠ 카메라 찍을 때마다 필름 느낌 나서 매일 들고 다녀요. 외관도 진짜 깔끔하고 A급 맞네요!", author: "김*연 · 구매 인증" },
+    { id: "seed-2", stars: 5, date: "2026.12.22", model: "iPhone 6s 16GB · 스페이스 그레이", text: "서브폰 겸 노래 들으려고 샀는데 3.5mm 이어폰 바로 꽂히니까 너무 편해요. 포장도 꼼꼼하게 와서 만족합니다.", author: "박*훈 · 구매 인증" },
+    { id: "seed-3", stars: 5, date: "2026.12.21", model: "iPhone SE 1st 32GB · 스페이스 그레이", text: "각진 디자인 너무 예쁨... 한 손에 쏙 들어오고 찍힘도 거의 없어요. 재입고되면 친구 것도 하나 더 사려구요!", author: "이*아 · 구매 인증" },
+    { id: "seed-4", stars: 4, date: "2026.12.20", model: "iPhone 6s 32GB · 스페이스 그레이", text: "배송 빠르고 투명 케이스랑 케이블까지 챙겨주셔서 바로 썼어요. 검수 꼼꼼히 해주신 게 느껴집니다.", author: "최*우 · 구매 인증" },
+    { id: "seed-5", stars: 5, date: "2026.12.19", model: "iPhone 6s 32GB · 실버", text: "인스타에서 보고 바로 샀는데 실버 뒷판이 진짜 영롱해요. 친구들이 다 어디서 샀냐고 물어봐요 ㅋㅋ", author: "정*빈 · 구매 인증" },
+    { id: "seed-6", stars: 5, date: "2026.12.19", model: "iPhone 6s 16GB · 실버", text: "사진 백업용 겸 디카 대용으로 딱이에요. 16GB도 클라우드 쓰면 충분하고 가성비 최고입니다.", author: "한*진 · 구매 인증" }
+  ];
+  const BASE_REVIEW_COUNT = 57;
+
+  const selectedColor = {};
+  BASE_PRODUCTS.forEach(p => { selectedColor[p.id] = p.defaultColor; });
+
+  let showAllReviews = false;
+  let currentStars = 5;
+  let authMode = "login";
+  let pendingOrderProduct = null;
+  let activeAdminTab = "orders";
+
+  function getProducts() {
+    return BASE_PRODUCTS.map(p => {
+      let price = p.price;
+      let origPrice = p.origPrice;
+      const savedPrice = localStorage.getItem("price:" + p.id);
+      if (savedPrice !== null) {
+        const parsed = parseInt(savedPrice, 10);
+        if (!Number.isNaN(parsed) && parsed > 0) {
+          price = parsed;
+          if (origPrice < price) origPrice = price;
+        }
+      }
+      const discount = origPrice > price ? Math.round((1 - price / origPrice) * 100) : 0;
+      const colors = p.colors.map(c => {
+        const savedStock = localStorage.getItem(`stock:${p.id}:${c.key}`);
+        const soldOut = savedStock !== null ? savedStock === "soldout" : c.soldOut;
+        return { ...c, soldOut };
+      });
+      return { ...p, price, origPrice, discount, colors };
+    });
+  }
+
+  function fmtWon(n) { return Number(n).toLocaleString("ko-KR") + "원"; }
+  function todayDot() {
+    const d = new Date();
+    return `${d.getFullYear()}.${String(d.getMonth() + 1).padStart(2, "0")}.${String(d.getDate()).padStart(2, "0")}`;
+  }
+  function escapeHtml(s) {
+    return String(s).replace(/[&<>"']/g, ch => ({
+      "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;"
+    }[ch]));
+  }
+  function toast(msg) {
+    const el = document.getElementById("toast");
+    el.textContent = msg;
+    el.classList.add("show");
+    clearTimeout(toast._t);
+    toast._t = setTimeout(() => el.classList.remove("show"), 2200);
+  }
+  function listByPrefix(prefix) {
+    const out = [];
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      if (k && k.startsWith(prefix)) {
+        try { out.push(JSON.parse(localStorage.getItem(k))); } catch {}
+      }
+    }
+    return out.sort((a, b) => (b.ts || 0) - (a.ts || 0));
+  }
+  function statusClass(s) {
+    if (s === "입금 완료" || s === "거래 완료" || s === "답변 완료") return "ok";
+    if (s === "배송 준비중" || s === "발송 완료") return "info";
+    return "";
+  }
+
+  // Auth (defaults cleanly; supervisor IDs unlock admin tab)
+  function getCurrentUser() {
+    try { return JSON.parse(sessionStorage.getItem("session_user") || "null"); } catch { return null; }
+  }
+  function isAdminUser(u) {
+    return Boolean(u && u.id === SUP_ID && u.role === "supervisor");
+  }
+  function setCurrentUser(u) {
+    if (u) sessionStorage.setItem("session_user", JSON.stringify(u));
+    else sessionStorage.removeItem("session_user");
+    renderAuthHeader();
+  }
+  function renderAuthHeader() {
+    const u = getCurrentUser();
+    const btn = document.getElementById("authBtn");
+    const logoutBtn = document.getElementById("logoutBtn");
+    const mainTabs = document.getElementById("mainTabs");
+    const adminTabBtn = document.getElementById("adminTabBtn");
+    const adminTopBadge = document.getElementById("adminTopBadge");
+    const adminOn = isAdminUser(u);
+
+    adminTabBtn.classList.toggle("hidden", !adminOn);
+    adminTopBadge.classList.toggle("hidden", !adminOn);
+    mainTabs.classList.toggle("cols-4", adminOn);
+    btn.classList.toggle("admin-on", false);
+
+    if (u) {
+      btn.textContent = `${u.nick}님`;
+      logoutBtn.classList.remove("hidden");
+    } else {
+      btn.textContent = "로그인 / 가입";
+      logoutBtn.classList.add("hidden");
+    }
+  }
+
+  // Tabs
+  function switchTab(name) {
+    if (name === "admin" && !isAdminUser(getCurrentUser())) {
+      return;
+    }
+    document.querySelectorAll(".tabs .tab[data-tab]").forEach(t => {
+      t.classList.toggle("active", t.dataset.tab === name);
+    });
+    ["store", "mypage", "cs", "admin"].forEach(id => {
+      document.getElementById("tab-" + id).classList.toggle("hidden", id !== name);
+    });
+    if (name === "store") renderProducts();
+    if (name === "mypage") renderOrders();
+    if (name === "cs") renderInquiries();
+    if (name === "admin") renderAdmin();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+  document.querySelectorAll("[data-tab]").forEach(btn => {
+    btn.addEventListener("click", () => switchTab(btn.dataset.tab));
+  });
+  document.querySelectorAll("[data-goto]").forEach(btn => {
+    btn.addEventListener("click", () => switchTab(btn.dataset.goto));
+  });
+
+  // Render Products
+  function renderProducts() {
+    const products = getProducts();
+    const grid = document.getElementById("productGrid");
+    grid.innerHTML = products.map(p => {
+      const cKey = selectedColor[p.id];
+      const color = p.colors.find(c => c.key === cKey) || p.colors[0];
+      const soldOut = color.soldOut;
+      const colorBtns = p.colors.map(c => {
+        const suffix = (c.soldOut && !p.colors.every(x => x.soldOut)) ? " (매진)" : "";
+        return `<button type="button" class="color-btn ${c.key === cKey ? "selected" : ""}" data-prod="${p.id}" data-color="${c.key}">
+          <span class="dot ${c.key}"></span>${escapeHtml(c.label + suffix)}
+        </button>`;
+      }).join("");
+      return `
+        <article class="card ${soldOut ? "soldout" : ""}">
+          <div class="img-wrap">
+            <img src="${color.img}" alt="${escapeHtml(p.name + " " + color.label)}">
+            ${soldOut ? `<div class="soldout-badge"><strong>매진</strong><span>입고 중</span></div>` : ""}
+          </div>
+          <div class="card-body">
+            <div class="card-head">
+              <h2>${escapeHtml(p.name)}</h2>
+              <span class="spec-pill">${escapeHtml(p.spec)}</span>
+            </div>
+            <p class="desc">${escapeHtml(p.desc)}</p>
+            <div class="colors">${colorBtns}</div>
+            <div class="price-row">
+              <div>
+                ${p.origPrice > p.price ? `<div class="price-orig">${fmtWon(p.origPrice)}</div>` : ""}
+                <div class="price-now">
+                  ${p.discount > 0 ? `<span class="discount">${p.discount}%</span>` : ""}
+                  <span class="final-price">${fmtWon(p.price)}</span>
+                </div>
+              </div>
+              <button type="button" class="order-btn" data-order="${p.id}" ${soldOut ? "disabled" : ""}>
+                ${soldOut ? "매진 · 입고 중" : "주문하기"}
+              </button>
+            </div>
+          </div>
+        </article>
+      `;
+    }).join("");
+
+    grid.querySelectorAll(".color-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        selectedColor[btn.dataset.prod] = btn.dataset.color;
+        renderProducts();
+      });
+    });
+    grid.querySelectorAll("[data-order]").forEach(btn => {
+      btn.addEventListener("click", () => openOrderModal(btn.dataset.order));
+    });
+  }
+
+  // Reviews
+  function renderReviews() {
+    const custom = listByPrefix("review:");
+    const hiddenSeed = new Set(JSON.parse(localStorage.getItem("hidden_seed_reviews") || "[]"));
+    const visibleSeed = SEED_REVIEWS.filter(r => !hiddenSeed.has(r.id));
+    const all = [...custom, ...visibleSeed];
+    const totalCount = Math.max(0, BASE_REVIEW_COUNT - hiddenSeed.size) + custom.length;
+    const avg = custom.length
+      ? ((4.9 * Math.max(1, BASE_REVIEW_COUNT - hiddenSeed.size) + custom.reduce((s, r) => s + Number(r.stars || 5), 0)) / Math.max(1, totalCount)).toFixed(1)
+      : "4.9";
+    document.getElementById("ratingSummary").innerHTML = `<strong>★ ${avg}</strong> · 후기 ${totalCount}건`;
+
+    const shown = showAllReviews ? all : all.slice(0, 6);
+    document.getElementById("reviewList").innerHTML = shown.map(r => `
+      <article class="review-card">
+        <div class="review-top">
+          <span class="stars" aria-label="별점 ${r.stars}점">${"★".repeat(r.stars) + "☆".repeat(5 - r.stars)}</span>
+          <span>${escapeHtml(r.date)}</span>
+        </div>
+        <div class="review-model">${escapeHtml(r.model)}</div>
+        <p>${escapeHtml(r.text)}</p>
+        <div class="review-author">${escapeHtml(r.author)}</div>
+      </article>
+    `).join("");
+
+    const moreBtn = document.getElementById("moreReviewsBtn");
+    if (all.length > 6) {
+      moreBtn.classList.remove("hidden");
+      moreBtn.textContent = showAllReviews ? "접기" : `후기 더보기 (${shown.length} / ${totalCount})`;
+    } else {
+      moreBtn.classList.add("hidden");
+    }
+  }
+  document.getElementById("moreReviewsBtn").addEventListener("click", () => {
+    showAllReviews = !showAllReviews;
+    renderReviews();
+  });
+
+  // Orders (My Page)
+  function renderOrders() {
+    const orders = listByPrefix("order:");
+    const box = document.getElementById("orderList");
+    const u = getCurrentUser();
+    document.getElementById("mypageUserDesc").textContent = u
+      ? `${u.nick}님 계정으로 접수한 주문과 입금 상태를 확인하실 수 있어요.`
+      : "접수한 주문과 입금 상태를 여기서 확인하실 수 있어요.";
+
+    if (!orders.length) {
+      box.innerHTML = `<div class="empty">아직 접수된 주문이 없어요.<br>스토어에서 기종과 색상을 골라 주문해 보세요.</div>`;
+      return;
+    }
+    box.innerHTML = `<div class="item-list">` + orders.map(o => `
+      <div class="record-card">
+        <div class="record-top">
+          <span class="status-pill ${statusClass(o.status)}">${escapeHtml(o.status || "입금 확인 대기")}</span>
+          <span class="record-meta">${escapeHtml(o.date)}</span>
+        </div>
+        <div class="record-title">${escapeHtml(o.productName)} · ${escapeHtml(o.colorLabel)}</div>
+        <div class="record-meta">결제 예정: <strong>${fmtWon(o.price)}</strong> · 입금자: ${escapeHtml(o.depositor)}</div>
+        <div class="record-meta">수령인: ${escapeHtml(o.name)} (${escapeHtml(o.phone)}) · ${escapeHtml(o.addr)}</div>
+        ${o.memo ? `<div class="record-meta">요청사항: ${escapeHtml(o.memo)}</div>` : ""}
+        <button type="button" class="danger-link" data-del-order="${escapeHtml(o.id)}">주문 취소</button>
+      </div>
+    `).join("") + `</div>`;
+
+    box.querySelectorAll("[data-del-order]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        localStorage.removeItem("order:" + btn.dataset.delOrder);
+        renderOrders();
+        toast("주문을 취소했어요.");
+      });
+    });
+  }
+
+  // Inquiries (CS)
+  function renderInquiries() {
+    const list = listByPrefix("inquiry:");
+    const box = document.getElementById("inquiryList");
+    if (!list.length) {
+      box.innerHTML = `<div class="empty">아직 남긴 1:1 문의가 없어요.</div>`;
+      return;
+    }
+    box.innerHTML = `<div class="item-list">` + list.map(q => `
+      <div class="record-card">
+        <div class="record-top">
+          <span class="status-pill ${q.reply ? "ok" : ""}">${q.reply ? "답변 완료" : "답변 대기"}</span>
+          <span class="record-meta">${escapeHtml(q.date)}</span>
+        </div>
+        <div class="record-title">${escapeHtml(q.title)}</div>
+        <div class="record-meta" style="margin:4px 0; color:var(--ink);">${escapeHtml(q.body)}</div>
+        <div class="record-meta">${escapeHtml(q.name)} · 답변 연락처: ${escapeHtml(q.contact)}</div>
+        ${q.reply ? `<div class="reply-box"><strong>관리자 답변</strong> · ${escapeHtml(q.reply)}</div>` : ""}
+        <button type="button" class="danger-link" data-del-inq="${escapeHtml(q.id)}">문의 삭제</button>
+      </div>
+    `).join("") + `</div>`;
+
+    box.querySelectorAll("[data-del-inq]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        localStorage.removeItem("inquiry:" + btn.dataset.delInq);
+        renderInquiries();
+        toast("문의를 삭제했어요.");
+      });
+    });
+  }
+
+  // Admin Supervisor Dashboard
+  function renderAdmin() {
+    const orders = listByPrefix("order:");
+    const inquiries = listByPrefix("inquiry:");
+    const customReviews = listByPrefix("review:");
+    const totalSales = orders.filter(o => o.status !== "취소").reduce((s, o) => s + Number(o.price || 0), 0);
+    const pendingInq = inquiries.filter(q => !q.reply).length;
+
+    document.getElementById("adminStats").innerHTML = `
+      <div class="stat-card"><div class="stat-label">총 주문</div><div class="stat-val">${orders.length}건</div></div>
+      <div class="stat-card"><div class="stat-label">매출 합계</div><div class="stat-val">${fmtWon(totalSales)}</div></div>
+      <div class="stat-card"><div class="stat-label">대기 문의</div><div class="stat-val">${pendingInq}건</div></div>
+      <div class="stat-card"><div class="stat-label">신규 후기</div><div class="stat-val">${customReviews.length}건</div></div>
+    `;
+
+    document.querySelectorAll("[data-admintab]").forEach(b => {
+      b.classList.toggle("active", b.dataset.admintab === activeAdminTab);
+    });
+
+    const body = document.getElementById("adminPanelBody");
+    if (activeAdminTab === "orders") {
+      if (!orders.length) {
+        body.innerHTML = `<div class="empty">아직 들어온 주문이 없어요.</div>`;
+        return;
+      }
+      body.innerHTML = `<div class="item-list">` + orders.map(o => `
+        <div class="record-card">
+          <div class="record-top">
+            <span class="status-pill ${statusClass(o.status)}">${escapeHtml(o.status || "입금 확인 대기")}</span>
+            <span class="record-meta">${escapeHtml(o.date)} · #${escapeHtml(o.id.slice(-5))}</span>
+          </div>
+          <div class="record-title">${escapeHtml(o.productName)} · ${escapeHtml(o.colorLabel)} (${fmtWon(o.price)})</div>
+          <div class="record-meta">수령인: ${escapeHtml(o.name)} / ${escapeHtml(o.phone)} / ${escapeHtml(o.addr)}</div>
+          <div class="record-meta">입금자명: ${escapeHtml(o.depositor)}${o.memo ? ` · 메모: ${escapeHtml(o.memo)}` : ""}</div>
+          <div class="row-actions">
+            <select class="small-select" data-order-status="${escapeHtml(o.id)}">
+              ${ORDER_STATUSES.map(st => `<option value="${st}" ${o.status === st ? "selected" : ""}>${st}</option>`).join("")}
+            </select>
+            <button type="button" class="danger-link" data-admin-del-order="${escapeHtml(o.id)}">삭제</button>
+          </div>
+        </div>
+      `).join("") + `</div>`;
+
+      body.querySelectorAll("[data-order-status]").forEach(sel => {
+        sel.addEventListener("change", () => {
+          const k = "order:" + sel.dataset.orderStatus;
+          const raw = localStorage.getItem(k);
+          if (!raw) return;
+          const rec = JSON.parse(raw);
+          rec.status = sel.value;
+          localStorage.setItem(k, JSON.stringify(rec));
+          renderAdmin();
+          toast(`주문 상태를 '${sel.value}'로 바꿨어요.`);
+        });
+      });
+      body.querySelectorAll("[data-admin-del-order]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          localStorage.removeItem("order:" + btn.dataset.adminDelOrder);
+          renderAdmin();
+          toast("주문을 삭제했어요.");
+        });
+      });
+    } else if (activeAdminTab === "inventory") {
+      const products = getProducts();
+      body.innerHTML = `<div class="item-list">` + products.map(p => `
+        <div class="record-card">
+          <div class="record-top">
+            <div class="record-title">${escapeHtml(p.name)} · ${escapeHtml(p.spec)}</div>
+            <div class="row-actions" style="margin-top:0;">
+              <input class="inline-input" type="number" min="1000" step="1000" value="${p.price}" data-price-input="${p.id}" aria-label="${escapeHtml(p.name)} 가격">
+              <button type="button" class="small-btn" data-save-price="${p.id}">가격 저장</button>
+            </div>
+          </div>
+          ${p.colors.map(c => `
+            <div class="stock-row">
+              <div><span class="dot ${c.key}" style="margin-right:6px;"></span><strong>${escapeHtml(c.label)}</strong></div>
+              <button type="button" class="toggle-btn ${c.soldOut ? "off" : "on"}" data-toggle-stock="${p.id}:${c.key}">
+                ${c.soldOut ? "매진 (판매중으로 변경)" : "판매중 (매진으로 변경)"}
+              </button>
+            </div>
+          `).join("")}
+        </div>
+      `).join("") + `</div>`;
+
+      body.querySelectorAll("[data-save-price]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const pid = btn.dataset.savePrice;
+          const inp = body.querySelector(`[data-price-input="${pid}"]`);
+          const val = parseInt(inp.value, 10);
+          if (Number.isNaN(val) || val < 1000) return toast("올바른 금액을 입력해 주세요.");
+          localStorage.setItem("price:" + pid, String(val));
+          renderProducts();
+          renderAdmin();
+          toast("가격을 저장했어요!");
+        });
+      });
+      body.querySelectorAll("[data-toggle-stock]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const [pid, ckey] = btn.dataset.toggleStock.split(":");
+          const prod = getProducts().find(x => x.id === pid);
+          const col = prod && prod.colors.find(c => c.key === ckey);
+          if (!col) return;
+          const next = col.soldOut ? "instock" : "soldout";
+          localStorage.setItem(`stock:${pid}:${ckey}`, next);
+          renderProducts();
+          renderAdmin();
+          toast(next === "instock" ? "판매중으로 바꿨어요!" : "매진 처리했어요.");
+        });
+      });
+    } else if (activeAdminTab === "inquiries") {
+      if (!inquiries.length) {
+        body.innerHTML = `<div class="empty">아직 들어온 1:1 문의가 없어요.</div>`;
+        return;
+      }
+      body.innerHTML = `<div class="item-list">` + inquiries.map(q => `
+        <div class="record-card">
+          <div class="record-top">
+            <span class="status-pill ${q.reply ? "ok" : ""}">${q.reply ? "답변 완료" : "답변 대기"}</span>
+            <span class="record-meta">${escapeHtml(q.date)} · ${escapeHtml(q.name)} (${escapeHtml(q.contact)})</span>
+          </div>
+          <div class="record-title">${escapeHtml(q.title)}</div>
+          <div class="record-meta" style="color:var(--ink); margin:4px 0 8px;">${escapeHtml(q.body)}</div>
+          <div class="field" style="margin-bottom:8px;">
+            <input type="text" data-reply-input="${escapeHtml(q.id)}" value="${escapeHtml(q.reply || "")}" placeholder="관리자 답변 입력...">
+          </div>
+          <div class="row-actions" style="margin-top:0;">
+            <button type="button" class="small-btn" data-save-reply="${escapeHtml(q.id)}">답변 저장</button>
+            <button type="button" class="danger-link" data-admin-del-inq="${escapeHtml(q.id)}">삭제</button>
+          </div>
+        </div>
+      `).join("") + `</div>`;
+
+      body.querySelectorAll("[data-save-reply]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const id = btn.dataset.saveReply;
+          const inp = body.querySelector(`[data-reply-input="${id}"]`);
+          const k = "inquiry:" + id;
+          const raw = localStorage.getItem(k);
+          if (!raw) return;
+          const rec = JSON.parse(raw);
+          rec.reply = inp.value.trim();
+          localStorage.setItem(k, JSON.stringify(rec));
+          renderAdmin();
+          toast("답변을 저장했어요!");
+        });
+      });
+      body.querySelectorAll("[data-admin-del-inq]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          localStorage.removeItem("inquiry:" + btn.dataset.adminDelInq);
+          renderAdmin();
+          toast("문의를 삭제했어요.");
+        });
+      });
+    } else if (activeAdminTab === "reviews") {
+      if (!customReviews.length) {
+        body.innerHTML = `<div class="empty">아직 새로 등록된 후기가 없어요. (기본 예시 후기 ${SEED_REVIEWS.length}건 표시 중)</div>`;
+        return;
+      }
+      body.innerHTML = `<div class="item-list">` + customReviews.map(r => `
+        <div class="record-card">
+          <div class="record-top">
+            <span class="stars">${"★".repeat(r.stars) + "☆".repeat(5 - r.stars)}</span>
+            <span class="record-meta">${escapeHtml(r.date)} · ${escapeHtml(r.model)}</span>
+          </div>
+          <div class="record-meta" style="color:var(--ink); margin:4px 0;">${escapeHtml(r.text)}</div>
+          <div class="row-actions">
+            <span class="record-meta">${escapeHtml(r.author)}</span>
+            <button type="button" class="danger-link" data-admin-del-rev="${escapeHtml(r.id)}">후기 삭제</button>
+          </div>
+        </div>
+      `).join("") + `</div>`;
+
+      body.querySelectorAll("[data-admin-del-rev]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          localStorage.removeItem("review:" + btn.dataset.adminDelRev);
+          renderReviews();
+          renderAdmin();
+          toast("후기를 삭제했어요.");
+        });
+      });
+    }
+  }
+  document.querySelectorAll("[data-admintab]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      activeAdminTab = btn.dataset.admintab;
+      renderAdmin();
+    });
+  });
+
+  // Modals
+  function openModal(id) { document.getElementById(id).classList.add("open"); }
+  function closeModal(id) { document.getElementById(id).classList.remove("open"); }
+  document.querySelectorAll("[data-close]").forEach(b => {
+    b.addEventListener("click", () => closeModal(b.dataset.close));
+  });
+  document.querySelectorAll(".backdrop").forEach(bg => {
+    bg.addEventListener("click", e => { if (e.target === bg) bg.classList.remove("open"); });
+  });
+
+  // Auth modal
+  function setAuthMode(mode) {
+    authMode = mode;
+    document.getElementById("authModeLogin").classList.toggle("active", mode === "login");
+    document.getElementById("authModeSignup").classList.toggle("active", mode === "signup");
+    document.getElementById("authNickWrap").classList.toggle("hidden", mode !== "signup");
+    document.getElementById("authModalTitle").textContent = mode === "signup" ? "회원가입" : "로그인";
+    document.getElementById("authSubmitBtn").textContent = mode === "signup" ? "가입하기" : "로그인";
+  }
+  function showAuthError(msg) {
+    const el = document.getElementById("authError");
+    if (!msg) {
+      el.classList.add("hidden");
+      el.textContent = "";
+    } else {
+      el.classList.remove("hidden");
+      el.textContent = msg;
+    }
+  }
+  document.getElementById("authBtn").addEventListener("click", () => {
+    setAuthMode("login");
+    showAuthError("");
+    openModal("authModal");
+  });
+  document.getElementById("authModeLogin").addEventListener("click", () => { setAuthMode("login"); showAuthError(""); });
+  document.getElementById("authModeSignup").addEventListener("click", () => { setAuthMode("signup"); showAuthError(""); });
+  document.getElementById("logoutBtn").addEventListener("click", () => {
+    setCurrentUser(null);
+    closeModal("authModal");
+    switchTab("store");
+    toast("로그아웃했어요.");
+  });
+  document.getElementById("authForm").addEventListener("submit", async e => {
+    e.preventDefault();
+    showAuthError("");
+    const id = document.getElementById("authId").value.trim();
+    const pw = document.getElementById("authPw").value;
+    if (!id || !pw) return;
+    const key = "user:" + id;
+    const pwHash = await sha256Hex(pw);
+
+    if (authMode === "signup") {
+      if (id === SUP_ID) {
+        showAuthError("이미 사용 중인 아이디입니다.");
+        return;
+      }
+      if (localStorage.getItem(key)) {
+        showAuthError("이미 가입된 아이디입니다.");
+        return;
+      }
+      const nick = document.getElementById("authNick").value.trim() || id;
+      const user = { id, nick, pwHash, role: "customer", ts: Date.now() };
+      localStorage.setItem(key, JSON.stringify(user));
+      setCurrentUser({ id, nick, role: "customer" });
+      closeModal("authModal");
+      toast(`${nick}님 가입을 환영해요!`);
+      document.getElementById("authForm").reset();
+      return;
+    }
+
+    // Login
+    if (id === SUP_ID) {
+      if (pwHash !== SUP_HASH) {
+        showAuthError("아이디 또는 비밀번호가 맞지 않습니다.");
+        return;
+      }
+      const supUser = { id: SUP_ID, nick: "mhb0413", role: "supervisor" };
+      setCurrentUser(supUser);
+      closeModal("authModal");
+      toast("로그인했어요.");
+      document.getElementById("authForm").reset();
+      return;
+    }
+
+    const saved = localStorage.getItem(key);
+    if (!saved) {
+      showAuthError("가입되지 않은 아이디입니다.");
+      return;
+    }
+    const parsed = JSON.parse(saved);
+    if (parsed.pwHash && parsed.pwHash !== pwHash) {
+      showAuthError("아이디 또는 비밀번호가 맞지 않습니다.");
+      return;
+    }
+    setCurrentUser({ id: parsed.id, nick: parsed.nick, role: "customer" });
+    closeModal("authModal");
+    toast(`${parsed.nick}님 로그인했어요.`);
+    document.getElementById("authForm").reset();
+  });
+
+  // Order modal
+  function openOrderModal(prodId) {
+    const p = getProducts().find(x => x.id === prodId);
+    if (!p) return;
+    const color = p.colors.find(c => c.key === selectedColor[p.id]);
+    if (!color || color.soldOut) return;
+    pendingOrderProduct = { product: p, color };
+    document.getElementById("orderSummary").innerHTML = `
+      <div><strong>${escapeHtml(p.name)} (${escapeHtml(p.spec)})</strong></div>
+      <div style="color:var(--muted); margin-top:2px;">색상: ${escapeHtml(color.label)} · 결제 금액: <strong style="color:var(--ink);">${fmtWon(p.price)}</strong></div>
+    `;
+    document.getElementById("orderFormWrap").classList.remove("hidden");
+    document.getElementById("orderDoneWrap").classList.add("hidden");
+    openModal("orderModal");
+  }
+  document.getElementById("orderForm").addEventListener("submit", e => {
+    e.preventDefault();
+    if (!pendingOrderProduct) return;
+    const id = String(Date.now());
+    const rec = {
+      id,
+      ts: Date.now(),
+      date: todayDot(),
+      status: "입금 확인 대기",
+      productName: `${pendingOrderProduct.product.name} ${pendingOrderProduct.product.spec}`,
+      colorLabel: pendingOrderProduct.color.label,
+      price: pendingOrderProduct.product.price,
+      name: document.getElementById("ordName").value.trim(),
+      phone: document.getElementById("ordPhone").value.trim(),
+      addr: document.getElementById("ordAddr").value.trim(),
+      depositor: document.getElementById("ordDepositor").value.trim(),
+      memo: document.getElementById("ordMemo").value.trim()
+    };
+    localStorage.setItem("order:" + id, JSON.stringify(rec));
+    document.getElementById("orderForm").reset();
+    document.getElementById("orderFormWrap").classList.add("hidden");
+    document.getElementById("orderDoneWrap").classList.remove("hidden");
+    document.getElementById("orderDoneText").textContent =
+      `${rec.productName} · ${rec.colorLabel} (${fmtWon(rec.price)}) 주문서가 정상 접수되었어요.`;
+  });
+  document.getElementById("goMypageAfterOrder").addEventListener("click", () => {
+    closeModal("orderModal");
+    switchTab("mypage");
+  });
+
+  // Review modal
+  document.getElementById("openReviewBtn").addEventListener("click", () => openModal("reviewModal"));
+  document.querySelectorAll("#starPicker .star-pick").forEach(btn => {
+    btn.addEventListener("click", () => {
+      currentStars = Number(btn.dataset.star);
+      document.querySelectorAll("#starPicker .star-pick").forEach(b => {
+        b.classList.toggle("on", Number(b.dataset.star) <= currentStars);
+      });
+    });
+  });
+  document.getElementById("reviewForm").addEventListener("submit", e => {
+    e.preventDefault();
+    const id = String(Date.now());
+    const rec = {
+      id,
+      ts: Date.now(),
+      stars: currentStars,
+      date: todayDot(),
+      model: document.getElementById("revModel").value,
+      author: document.getElementById("revAuthor").value.trim() + " · 구매 인증",
+      text: document.getElementById("revBody").value.trim()
+    };
+    localStorage.setItem("review:" + id, JSON.stringify(rec));
+    document.getElementById("reviewForm").reset();
+    closeModal("reviewModal");
+    renderReviews();
+    toast("후기가 등록되었어요!");
+  });
+
+  // CS Inquiry form
+  document.getElementById("inquiryForm").addEventListener("submit", e => {
+    e.preventDefault();
+    const id = String(Date.now());
+    const rec = {
+      id,
+      ts: Date.now(),
+      date: todayDot(),
+      status: "답변 대기",
+      name: document.getElementById("inqName").value.trim(),
+      contact: document.getElementById("inqContact").value.trim(),
+      title: document.getElementById("inqTitle").value.trim(),
+      body: document.getElementById("inqBody").value.trim(),
+      reply: ""
+    };
+    localStorage.setItem("inquiry:" + id, JSON.stringify(rec));
+    document.getElementById("inquiryForm").reset();
+    renderInquiries();
+    toast("문의가 접수되었어요!");
+  });
+
+  // Seed supervisor account record if missing? Keep default load clean without overwriting localStorage!
+  renderAuthHeader();
+  renderProducts();
+  renderReviews();
+})();
+</script>
+</body>
+</html>
